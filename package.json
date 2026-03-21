@@ -1,0 +1,21 @@
+{
+  "name": "developer-portfolio",
+  "version": "1.0.0",
+  "description": "현대적인 웹 기반 개발자 이력서",
+  "main": "index.html",
+  "scripts": {
+    "dev": "tailwindcss -i ./styles.css -o ./dist/output.css --watch",
+    "build": "tailwindcss -i ./styles.css -o ./dist/output.css --minify"
+  },
+  "keywords": [
+    "portfolio",
+    "resume",
+    "developer",
+    "tailwindcss"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "tailwindcss": "^3.4.0"
+  }
+}
