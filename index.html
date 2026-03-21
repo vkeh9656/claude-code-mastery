@@ -22,10 +22,12 @@
 </head>
 <body class="bg-white text-gray-800">
     <!-- 네비게이션 -->
-    <nav class="fixed top-0 w-full bg-white shadow-md z-50" aria-label="메인 네비게이션">
-        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+    <nav class="fixed top-0 w-full bg-white/80 backdrop-blur-xl shadow-lg z-50 border-b border-slate-100/50" aria-label="메인 네비게이션">
+        <div class="max-w-7xl mx-auto px-6 py-3 flex justify-between items-center">
             <!-- 로고 -->
-            <div class="text-2xl font-bold text-blue-500">포트폴리오</div>
+            <div class="text-2xl font-black bg-gradient-to-r from-blue-600 to-cyan-600 bg-clip-text text-transparent">
+                Dev Portfolio
+            </div>
 
             <!-- 데스크톱 메뉴 -->
             <div class="hidden md:flex gap-8">
@@ -59,39 +61,77 @@
     <!-- 메인 콘텐츠 -->
     <main class="pt-20">
         <!-- 프로필 섹션 -->
-        <section id="profile" class="gradient-bg text-white py-20 md:py-32 text-center">
-            <div class="max-w-6xl mx-auto px-4">
-                <h1 class="text-4xl md:text-5xl font-bold mb-4">김개발</h1>
-                <p id="typing-text" class="text-xl md:text-2xl mb-2">풀스택 웹 개발자</p>
-                <p class="text-lg text-blue-100 mb-8">React, Node.js, 그리고 모던 웹 기술을 활용한 개발</p>
-                <a href="#contact" class="btn-primary inline-block">연락하기</a>
+        <section id="profile" class="gradient-bg text-white py-32 md:py-48 text-center relative">
+            <!-- 배경 데코레이션 -->
+            <div class="decoration-circle decoration-circle-blue -top-32 -left-32"></div>
+            <div class="decoration-circle decoration-circle-cyan -bottom-32 -right-32"></div>
+
+            <div class="max-w-4xl mx-auto px-6 relative z-10">
+                <div class="mb-6 text-blue-300 font-semibold tracking-widest uppercase">
+                    Welcome to My Portfolio
+                </div>
+                <h1 class="text-5xl md:text-7xl font-black mb-6 leading-tight">
+                    <span class="text-white">안녕하세요,</span><br>
+                    <span class="bg-gradient-to-r from-blue-300 to-cyan-300 bg-clip-text text-transparent">
+                        김개발
+                    </span>
+                </h1>
+                <p id="typing-text" class="text-2xl md:text-3xl mb-8 font-light text-blue-100">
+                    풀스택 웹 개발자
+                </p>
+                <p class="text-lg text-blue-200 mb-12 max-w-2xl mx-auto leading-relaxed">
+                    React, Node.js, TypeScript와 모던 웹 기술을 활용하여<br>
+                    사용자 중심의 혁신적인 디지털 경험을 창조합니다.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="#contact" class="btn-primary">지금 바로 연락하기</a>
+                    <a href="#projects" class="btn-secondary">포트폴리오 보기</a>
+                </div>
             </div>
         </section>
 
         <!-- About 섹션 -->
-        <section id="about" class="py-16 md:py-24 bg-gray-50" aria-labelledby="about-heading">
-            <div class="max-w-6xl mx-auto px-4">
-                <h2 id="about-heading" class="section-title">소개</h2>
-                <div class="grid md:grid-cols-2 gap-8">
+        <section id="about" class="py-24 md:py-32 bg-slate-50 relative" aria-labelledby="about-heading">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="mb-16">
+                    <h2 id="about-heading" class="section-title">소개</h2>
+                    <p class="section-subtitle">저에 대해 알아보세요</p>
+                </div>
+                <div class="grid md:grid-cols-2 gap-12">
                     <div>
-                        <p class="text-gray-700 mb-4 leading-relaxed">
-                            안녕하세요. 저는 풀스택 웹 개발자로 5년 이상의 개발 경험을 가지고 있습니다.
+                        <p class="text-slate-700 mb-6 leading-relaxed text-lg">
+                            안녕하세요. 저는 <span class="font-semibold text-blue-600">5년 이상의 경험</span>을 가진 풀스택 웹 개발자입니다.
                         </p>
-                        <p class="text-gray-700 mb-4 leading-relaxed">
-                            사용자 중심의 웹 애플리케이션을 만드는 것을 좋아하며, 깔끔한 코드와 좋은 아키텍처를 추구합니다.
+                        <p class="text-slate-700 mb-6 leading-relaxed text-lg">
+                            사용자 중심의 웹 애플리케이션을 만드는 것을 좋아하며, <span class="font-semibold text-blue-600">깔끔한 코드</span>와 <span class="font-semibold text-blue-600">좋은 아키텍처</span>를 추구합니다.
                         </p>
-                        <p class="text-gray-700 leading-relaxed">
-                            새로운 기술 학습을 즐기고, 팀과의 협업을 중요하게 생각합니다.
+                        <p class="text-slate-700 leading-relaxed text-lg">
+                            새로운 기술 학습을 즐기고, <span class="font-semibold text-blue-600">팀과의 협업</span>을 중요하게 생각합니다.
                         </p>
                     </div>
-                    <div class="bg-white p-8 rounded-lg shadow-md">
-                        <h3 class="text-xl font-bold text-gray-800 mb-4">핵심 역량</h3>
-                        <ul class="space-y-2 text-gray-700">
-                            <li>✓ 반응형 웹 디자인</li>
-                            <li>✓ RESTful API 개발</li>
-                            <li>✓ 데이터베이스 설계</li>
-                            <li>✓ 성능 최적화</li>
-                            <li>✓ 팀 협업 및 코드 리뷰</li>
+                    <div class="card-base">
+                        <h3 class="text-2xl font-bold text-slate-900 mb-8">🎯 핵심 역량</h3>
+                        <ul class="space-y-4">
+                            <li class="flex items-start gap-3 text-slate-700 text-lg">
+                                <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-blue-100 text-blue-600 font-bold text-sm mt-1 flex-shrink-0">✓</span>
+                                <span>반응형 웹 디자인 및 UI/UX 구현</span>
+                            </li>
+                            <li class="flex items-start gap-3 text-slate-700 text-lg">
+                                <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-blue-100 text-blue-600 font-bold text-sm mt-1 flex-shrink-0">✓</span>
+                                <span>RESTful API 개발 및 최적화</span>
+                            </li>
+                            <li class="flex items-start gap-3 text-slate-700 text-lg">
+                                <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-blue-100 text-blue-600 font-bold text-sm mt-1 flex-shrink-0">✓</span>
+                                <span>데이터베이스 설계 및 관리</span>
+                            </li>
+                            <li class="flex items-start gap-3 text-slate-700 text-lg">
+                                <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-blue-100 text-blue-600 font-bold text-sm mt-1 flex-shrink-0">✓</span>
+                                <span>웹 성능 최적화 및 모니터링</span>
+                            </li>
+                            <li class="flex items-start gap-3 text-slate-700 text-lg">
+                                <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-blue-100 text-blue-600 font-bold text-sm mt-1 flex-shrink-0">✓</span>
+                                <span>팀 협업 및 코드 리뷰 문화</span>
+                            </li>
                         </ul>
                     </div>
                 </div>
@@ -99,55 +139,106 @@
         </section>
 
         <!-- Experience 섹션 -->
-        <section id="experience" class="py-16 md:py-24" aria-labelledby="experience-heading">
-            <div class="max-w-6xl mx-auto px-4">
-                <h2 id="experience-heading" class="section-title">경력</h2>
-                <div class="space-y-6">
+        <section id="experience" class="py-24 md:py-32 bg-white relative" aria-labelledby="experience-heading">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="mb-16">
+                    <h2 id="experience-heading" class="section-title">경력</h2>
+                    <p class="section-subtitle">지금까지의 성장 경험</p>
+                </div>
+                <div class="space-y-8">
                     <!-- 경력 항목 1 -->
-                    <div class="border-l-4 border-blue-500 pl-6 py-4">
-                        <h3 class="text-2xl font-bold text-gray-800">시니어 웹 개발자</h3>
-                        <p class="text-gray-600 mb-2">테크 스타트업 (2022 ~ 현재)</p>
-                        <ul class="text-gray-700 space-y-1">
-                            <li>• React와 Node.js를 활용한 풀스택 애플리케이션 개발</li>
-                            <li>• 성능 최적화로 페이지 로드 시간 40% 단축</li>
-                            <li>• 신입 개발자 온보딩 및 멘토링</li>
-                        </ul>
+                    <div class="experience-item bg-white p-8 rounded-xl border border-slate-100/50 hover:border-blue-200 transition-colors">
+                        <div class="flex items-start justify-between">
+                            <div class="flex-1">
+                                <h3 class="text-2xl font-bold text-slate-900 mb-2">시니어 웹 개발자</h3>
+                                <p class="text-blue-600 font-semibold mb-4">테크 스타트업 (2022 ~ 현재)</p>
+                                <ul class="space-y-3 text-slate-700">
+                                    <li class="flex items-start gap-3">
+                                        <span class="text-blue-500 font-bold mt-1">▸</span>
+                                        <span>React와 Node.js를 활용한 풀스택 애플리케이션 개발</span>
+                                    </li>
+                                    <li class="flex items-start gap-3">
+                                        <span class="text-blue-500 font-bold mt-1">▸</span>
+                                        <span>성능 최적화로 페이지 로드 시간 <span class="font-semibold text-blue-600">40% 단축</span></span>
+                                    </li>
+                                    <li class="flex items-start gap-3">
+                                        <span class="text-blue-500 font-bold mt-1">▸</span>
+                                        <span>신입 개발자 온보딩 및 멘토링</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            <span class="hidden sm:inline-block px-4 py-2 bg-blue-100 text-blue-700 rounded-lg font-semibold text-sm ml-4">2년차</span>
+                        </div>
                     </div>
 
                     <!-- 경력 항목 2 -->
-                    <div class="border-l-4 border-green-500 pl-6 py-4">
-                        <h3 class="text-2xl font-bold text-gray-800">웹 개발자</h3>
-                        <p class="text-gray-600 mb-2">IT 솔루션 회사 (2019 ~ 2022)</p>
-                        <ul class="text-gray-700 space-y-1">
-                            <li>• 다양한 클라이언트 프로젝트 담당</li>
-                            <li>• Vue.js 기반 대시보드 개발</li>
-                            <li>• RESTful API 설계 및 구현</li>
-                        </ul>
+                    <div class="experience-item bg-white p-8 rounded-xl border border-slate-100/50 hover:border-green-200 transition-colors">
+                        <div class="flex items-start justify-between">
+                            <div class="flex-1">
+                                <h3 class="text-2xl font-bold text-slate-900 mb-2">웹 개발자</h3>
+                                <p class="text-green-600 font-semibold mb-4">IT 솔루션 회사 (2019 ~ 2022)</p>
+                                <ul class="space-y-3 text-slate-700">
+                                    <li class="flex items-start gap-3">
+                                        <span class="text-green-500 font-bold mt-1">▸</span>
+                                        <span>다양한 클라이언트 프로젝트 담당</span>
+                                    </li>
+                                    <li class="flex items-start gap-3">
+                                        <span class="text-green-500 font-bold mt-1">▸</span>
+                                        <span>Vue.js 기반 대시보드 개발</span>
+                                    </li>
+                                    <li class="flex items-start gap-3">
+                                        <span class="text-green-500 font-bold mt-1">▸</span>
+                                        <span>RESTful API 설계 및 구현</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            <span class="hidden sm:inline-block px-4 py-2 bg-green-100 text-green-700 rounded-lg font-semibold text-sm ml-4">3년차</span>
+                        </div>
                     </div>
 
                     <!-- 경력 항목 3 -->
-                    <div class="border-l-4 border-yellow-500 pl-6 py-4">
-                        <h3 class="text-2xl font-bold text-gray-800">주니어 개발자</h3>
-                        <p class="text-gray-600 mb-2">웹에이전시 (2019)</p>
-                        <ul class="text-gray-700 space-y-1">
-                            <li>• HTML, CSS, JavaScript 기반 웹 사이트 구축</li>
-                            <li>• 디자이너와 협업하여 UI 구현</li>
-                            <li>• 웹 표준 및 접근성 준수</li>
-                        </ul>
+                    <div class="experience-item bg-white p-8 rounded-xl border border-slate-100/50 hover:border-amber-200 transition-colors">
+                        <div class="flex items-start justify-between">
+                            <div class="flex-1">
+                                <h3 class="text-2xl font-bold text-slate-900 mb-2">주니어 개발자</h3>
+                                <p class="text-amber-600 font-semibold mb-4">웹에이전시 (2019)</p>
+                                <ul class="space-y-3 text-slate-700">
+                                    <li class="flex items-start gap-3">
+                                        <span class="text-amber-500 font-bold mt-1">▸</span>
+                                        <span>HTML, CSS, JavaScript 기반 웹 사이트 구축</span>
+                                    </li>
+                                    <li class="flex items-start gap-3">
+                                        <span class="text-amber-500 font-bold mt-1">▸</span>
+                                        <span>디자이너와 협업하여 UI 구현</span>
+                                    </li>
+                                    <li class="flex items-start gap-3">
+                                        <span class="text-amber-500 font-bold mt-1">▸</span>
+                                        <span>웹 표준 및 접근성 준수</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            <span class="hidden sm:inline-block px-4 py-2 bg-amber-100 text-amber-700 rounded-lg font-semibold text-sm ml-4">1년차</span>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
         <!-- Skills 섹션 -->
-        <section id="skills" class="py-16 md:py-24 bg-gray-50" aria-labelledby="skills-heading">
-            <div class="max-w-6xl mx-auto px-4">
-                <h2 id="skills-heading" class="section-title">기술 스택</h2>
+        <section id="skills" class="py-24 md:py-32 bg-slate-50 relative" aria-labelledby="skills-heading">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="mb-16">
+                    <h2 id="skills-heading" class="section-title">기술 스택</h2>
+                    <p class="section-subtitle">사용하고 있는 기술들</p>
+                </div>
                 <div class="grid md:grid-cols-3 gap-8">
                     <!-- 프론트엔드 -->
-                    <div class="bg-white p-6 rounded-lg shadow-md">
-                        <h3 class="text-xl font-bold text-gray-800 mb-4">프론트엔드</h3>
-                        <div>
+                    <div class="card-base group hover:shadow-2xl">
+                        <div class="flex items-center gap-3 mb-6">
+                            <span class="text-4xl">🎨</span>
+                            <h3 class="text-2xl font-bold text-slate-900">프론트엔드</h3>
+                        </div>
+                        <div class="space-y-2">
                             <span class="skill-badge">HTML5</span>
                             <span class="skill-badge">CSS3</span>
                             <span class="skill-badge">JavaScript</span>
@@ -158,9 +249,12 @@
                     </div>
 
                     <!-- 백엔드 -->
-                    <div class="bg-white p-6 rounded-lg shadow-md">
-                        <h3 class="text-xl font-bold text-gray-800 mb-4">백엔드</h3>
-                        <div>
+                    <div class="card-base group hover:shadow-2xl">
+                        <div class="flex items-center gap-3 mb-6">
+                            <span class="text-4xl">⚙️</span>
+                            <h3 class="text-2xl font-bold text-slate-900">백엔드</h3>
+                        </div>
+                        <div class="space-y-2">
                             <span class="skill-badge">Node.js</span>
                             <span class="skill-badge">Express.js</span>
                             <span class="skill-badge">Python</span>
@@ -171,9 +265,12 @@
                     </div>
 
                     <!-- 도구 & 기타 -->
-                    <div class="bg-white p-6 rounded-lg shadow-md">
-                        <h3 class="text-xl font-bold text-gray-800 mb-4">도구 & 기타</h3>
-                        <div>
+                    <div class="card-base group hover:shadow-2xl">
+                        <div class="flex items-center gap-3 mb-6">
+                            <span class="text-4xl">🛠️</span>
+                            <h3 class="text-2xl font-bold text-slate-900">도구 & 기타</h3>
+                        </div>
+                        <div class="space-y-2">
                             <span class="skill-badge">Git</span>
                             <span class="skill-badge">Docker</span>
                             <span class="skill-badge">AWS</span>
@@ -187,9 +284,12 @@
         </section>
 
         <!-- Projects 섹션 -->
-        <section id="projects" class="py-16 md:py-24" aria-labelledby="projects-heading">
-            <div class="max-w-6xl mx-auto px-4">
-                <h2 id="projects-heading" class="section-title">프로젝트</h2>
+        <section id="projects" class="py-24 md:py-32 bg-white relative" aria-labelledby="projects-heading">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="mb-16">
+                    <h2 id="projects-heading" class="section-title">프로젝트</h2>
+                    <p class="section-subtitle">최근 진행한 프로젝트들</p>
+                </div>
                 <div class="grid md:grid-cols-2 gap-8">
                     <!-- 프로젝트 1 -->
                     <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
@@ -263,12 +363,14 @@
         </section>
 
         <!-- SNS 링크 섹션 -->
-        <section id="social" class="py-16 md:py-24" aria-labelledby="social-heading">
-            <div class="max-w-6xl mx-auto px-4">
-                <h2 id="social-heading" class="section-title text-center">소셜 미디어</h2>
-                <p class="text-center text-gray-600 text-lg mb-12">
-                    다양한 플랫폼에서 저를 팔로우하고 최신 소식을 받아보세요.
-                </p>
+        <section id="social" class="py-24 md:py-32 bg-slate-50 relative" aria-labelledby="social-heading">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="mb-16 text-center">
+                    <h2 id="social-heading" class="section-title inline-block">소셜 미디어</h2>
+                    <p class="section-subtitle text-center mt-4">
+                        다양한 플랫폼에서 저를 팔로우하고 최신 소식을 받아보세요.
+                    </p>
+                </div>
                 <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-6">
                     <!-- GitHub -->
                     <a href="https://github.com" target="_blank" rel="noopener noreferrer"
@@ -338,41 +440,46 @@
         </section>
 
         <!-- Contact 섹션 -->
-        <section id="contact" class="py-16 md:py-24 bg-gray-50" aria-labelledby="contact-heading">
-            <div class="max-w-6xl mx-auto px-4 text-center">
-                <h2 id="contact-heading" class="section-title">연락처</h2>
-                <p class="text-gray-600 text-lg mb-8">
-                    새로운 기회나 협업에 대해 이야기하고 싶으신가요? 아래의 정보로 연락주세요.
+        <section id="contact" class="py-24 md:py-32 bg-gradient-to-br from-slate-900 to-slate-800 text-white relative" aria-labelledby="contact-heading">
+            <!-- 배경 데코레이션 -->
+            <div class="decoration-circle decoration-circle-blue -top-20 -right-40 opacity-20"></div>
+            <div class="decoration-circle decoration-circle-cyan -bottom-40 -left-40 opacity-20"></div>
+
+            <div class="max-w-7xl mx-auto px-6 text-center relative z-10">
+                <h2 id="contact-heading" class="text-4xl md:text-5xl font-black mb-6">함께 프로젝트를 만들어요</h2>
+                <p class="text-blue-200 text-lg mb-12 max-w-2xl mx-auto leading-relaxed">
+                    새로운 기회나 협업에 대해 이야기하고 싶으신가요? <br>
+                    편하게 연락주세요. 성심껏 답변하겠습니다.
                 </p>
 
                 <div class="grid md:grid-cols-3 gap-8 mb-12">
                     <!-- 이메일 -->
-                    <div class="bg-white p-6 rounded-lg shadow-md">
-                        <div class="text-4xl mb-4">📧</div>
-                        <h3 class="text-xl font-bold text-gray-800 mb-2">이메일</h3>
-                        <a href="mailto:hello@example.com" class="text-blue-500 hover:underline">hello@example.com</a>
-                    </div>
+                    <a href="mailto:hello@example.com" class="group bg-white/10 backdrop-blur-sm p-8 rounded-2xl border border-white/20 hover:border-blue-400/50 hover:bg-blue-500/10 transition-all duration-300">
+                        <div class="text-5xl mb-4">📧</div>
+                        <h3 class="text-xl font-bold text-white mb-2">이메일</h3>
+                        <p class="text-blue-200 group-hover:text-blue-100 transition-colors">hello@example.com</p>
+                    </a>
 
                     <!-- 전화 -->
-                    <div class="bg-white p-6 rounded-lg shadow-md">
-                        <div class="text-4xl mb-4">📱</div>
-                        <h3 class="text-xl font-bold text-gray-800 mb-2">전화</h3>
-                        <a href="tel:+82-10-1234-5678" class="text-blue-500 hover:underline">010-1234-5678</a>
-                    </div>
+                    <a href="tel:+82-10-1234-5678" class="group bg-white/10 backdrop-blur-sm p-8 rounded-2xl border border-white/20 hover:border-cyan-400/50 hover:bg-cyan-500/10 transition-all duration-300">
+                        <div class="text-5xl mb-4">📱</div>
+                        <h3 class="text-xl font-bold text-white mb-2">전화</h3>
+                        <p class="text-blue-200 group-hover:text-blue-100 transition-colors">010-1234-5678</p>
+                    </a>
 
                     <!-- 소셜 -->
-                    <div class="bg-white p-6 rounded-lg shadow-md">
-                        <div class="text-4xl mb-4">🔗</div>
-                        <h3 class="text-xl font-bold text-gray-800 mb-2">소셜</h3>
+                    <div class="group bg-white/10 backdrop-blur-sm p-8 rounded-2xl border border-white/20 hover:border-purple-400/50 hover:bg-purple-500/10 transition-all duration-300">
+                        <div class="text-5xl mb-4">🔗</div>
+                        <h3 class="text-xl font-bold text-white mb-4">소셜</h3>
                         <div class="flex justify-center gap-4">
-                            <a href="#" class="text-blue-500 hover:underline">GitHub</a>
-                            <a href="#" class="text-blue-500 hover:underline">LinkedIn</a>
+                            <a href="#" class="text-blue-300 hover:text-blue-100 transition-colors font-semibold">GitHub</a>
+                            <a href="#" class="text-blue-300 hover:text-blue-100 transition-colors font-semibold">LinkedIn</a>
                         </div>
                     </div>
                 </div>
 
                 <!-- CTA 버튼 -->
-                <a href="mailto:hello@example.com" class="btn-primary inline-block">이메일로 연락하기</a>
+                <a href="mailto:hello@example.com" class="btn-primary inline-block">지금 바로 이메일 보내기</a>
             </div>
         </section>
     </main>
@@ -383,10 +490,15 @@
     </button>
 
     <!-- 푸터 -->
-    <footer class="bg-gray-800 text-white py-8">
-        <div class="max-w-6xl mx-auto px-4 text-center">
-            <p class="mb-2">&copy; 2026 Kim Developer. 모든 권리 보유.</p>
-            <p class="text-gray-400">Made with ❤️ using HTML, CSS, JavaScript & TailwindCSS</p>
+    <footer class="bg-slate-950 text-slate-400 py-12 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <div class="mb-6 flex items-center justify-center gap-2">
+                <div class="text-2xl font-black bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">
+                    Dev Portfolio
+                </div>
+            </div>
+            <p class="mb-2 text-slate-500">&copy; 2026 Kim Developer. 모든 권리 보유.</p>
+            <p class="text-slate-600">Made with <span class="text-red-400">❤️</span> using HTML, CSS, JavaScript & TailwindCSS</p>
         </div>
     </footer>
 

@@ -9,44 +9,124 @@ html {
   scroll-behavior: smooth;
 }
 
-/* 색상 그래디언트 배경 */
-.gradient-bg {
-  @apply bg-gradient-to-r from-blue-500 to-green-500;
+/* 글로벌 기본 스타일 */
+body {
+  @apply bg-slate-50;
+  font-family: 'Segoe UI', 'Roboto', 'Noto Sans', sans-serif;
 }
 
-/* 카드 호버 효과 */
+/* 색상 그래디언트 배경 - 현대적 그래디언트 */
+.gradient-bg {
+  @apply bg-gradient-to-br from-slate-900 via-blue-900 to-slate-900 relative overflow-hidden;
+}
+
+/* 그래디언트 배경 애니메이션 요소 */
+.gradient-bg::before {
+  content: '';
+  @apply absolute inset-0 bg-gradient-to-r from-blue-500/10 to-cyan-500/10;
+  animation: gradientShift 6s ease-in-out infinite;
+}
+
+@keyframes gradientShift {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+.gradient-bg > * {
+  @apply relative z-10;
+}
+
+/* 카드 호버 효과 - 더 섬세한 효과 */
 .card-hover {
-  @apply transition-transform duration-300 hover:scale-105 hover:shadow-lg;
+  @apply transition-all duration-300 hover:shadow-xl cursor-pointer;
+}
+
+.card-hover:hover {
+  transform: scale(1.02);
 }
 
 /* 섹션 제목 스타일 */
 .section-title {
-  @apply text-3xl md:text-4xl font-bold text-dark mb-8;
+  @apply text-3xl md:text-5xl font-bold text-slate-900 mb-4 relative;
+  background: linear-gradient(135deg, #1e293b, #0f172a);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.section-title::after {
+  content: '';
+  @apply absolute bottom-0 left-0 h-1 bg-gradient-to-r from-blue-500 to-cyan-500 rounded-full;
+  width: 60px;
+}
+
+/* 섹션 소제목 */
+.section-subtitle {
+  @apply text-gray-600 text-lg mb-12 leading-relaxed max-w-2xl;
 }
 
 /* 버튼 스타일 */
 .btn-primary {
-  @apply px-6 py-3 bg-blue-500 text-white rounded-lg font-semibold hover:bg-blue-600 transition-colors duration-200;
+  @apply px-8 py-4 bg-gradient-to-r from-blue-500 to-cyan-500 text-white rounded-xl font-semibold
+         hover:shadow-2xl hover:shadow-blue-500/50 transition-all duration-300 transform hover:-translate-y-1;
+  box-shadow: 0 10px 30px rgba(59, 130, 246, 0.2);
+}
+
+.btn-primary:hover {
+  @apply scale-105;
 }
 
 .btn-secondary {
-  @apply px-6 py-3 bg-gray-200 text-dark rounded-lg font-semibold hover:bg-gray-300 transition-colors duration-200;
+  @apply px-8 py-4 bg-white text-slate-900 rounded-xl font-semibold border-2 border-slate-200
+         hover:border-blue-500 hover:text-blue-500 transition-all duration-300;
 }
 
-/* 스킬 배지 */
+/* 스킬 배지 - 현대적 디자인 */
 .skill-badge {
-  @apply inline-block px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-sm font-semibold mr-2 mb-2;
+  @apply inline-block px-4 py-2 bg-gradient-to-r from-blue-50 to-cyan-50
+         text-blue-700 rounded-full text-sm font-semibold mr-2 mb-2
+         border border-blue-200/50 hover:border-blue-400 transition-all cursor-default;
 }
 
 /* 활성 네비게이션 링크 */
+.nav-link {
+  @apply relative px-1 py-2 text-slate-700 hover:text-blue-600 transition-colors font-medium;
+}
+
 .nav-link.active {
-  @apply text-blue-500 border-b-2 border-blue-500;
+  @apply text-blue-600;
+}
+
+.nav-link.active::after {
+  content: '';
+  @apply absolute bottom-0 left-0 right-0 h-0.5 bg-gradient-to-r from-blue-500 to-cyan-500 rounded-full;
+}
+
+/* 카드 기본 스타일 */
+.card-base {
+  @apply bg-white rounded-2xl p-8 shadow-md hover:shadow-lg transition-shadow duration-300
+         border border-slate-100/50;
+}
+
+/* 경력 항목 */
+.experience-item {
+  @apply relative pl-8 pb-8 border-l-4 border-blue-200;
+}
+
+.experience-item:last-child {
+  @apply pb-0;
+}
+
+.experience-item::before {
+  content: '';
+  @apply absolute left-0 top-0 w-4 h-4 bg-blue-500 rounded-full -translate-x-2 shadow-lg;
 }
 
 /* 타이핑 커서 깜빡임 효과 */
 .typing-cursor::after {
   content: '|';
   animation: blink 0.7s infinite;
+  @apply ml-1;
 }
 
 @keyframes blink {
@@ -56,4 +136,17 @@ html {
   50% {
     opacity: 0;
   }
+}
+
+/* 배경 decoration */
+.decoration-circle {
+  @apply absolute rounded-full blur-3xl pointer-events-none;
+}
+
+.decoration-circle-blue {
+  @apply bg-blue-500/10 w-96 h-96;
+}
+
+.decoration-circle-cyan {
+  @apply bg-cyan-500/10 w-72 h-72;
 }
