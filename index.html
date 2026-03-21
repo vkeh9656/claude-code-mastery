@@ -3,14 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="풀스택 개발자 이력서 포트폴리오">
+    <meta name="description" content="풀스택 개발자 이력서 포트폴리오 - React, Node.js 전문">
     <meta name="theme-color" content="#3b82f6">
+    <!-- SEO & Social Meta Tags -->
+    <meta name="author" content="개발자 이름">
+    <meta name="robots" content="index, follow">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="개발자 이력서 - 포트폴리오">
+    <meta property="og:description" content="풀스택 개발자 포트폴리오 및 이력서. React, Node.js, TypeScript 등 모던 웹 기술 활용">
+    <meta property="og:url" content="https://your-domain.com">
+    <meta property="og:image" content="https://your-domain.com/assets/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="개발자 이력서 - 포트폴리오">
+    <meta name="twitter:description" content="풀스택 개발자 포트폴리오 및 이력서">
+    <link rel="canonical" href="https://your-domain.com">
     <title>개발자 이력서 - 포트폴리오</title>
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="dist/output.css">
 </head>
 <body class="bg-white text-gray-800">
     <!-- 네비게이션 -->
-    <nav class="fixed top-0 w-full bg-white shadow-md z-50">
+    <nav class="fixed top-0 w-full bg-white shadow-md z-50" aria-label="메인 네비게이션">
         <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
             <!-- 로고 -->
             <div class="text-2xl font-bold text-blue-500">포트폴리오</div>
@@ -21,11 +33,12 @@
                 <a href="#experience" class="nav-link hover:text-blue-500 transition-colors">경력</a>
                 <a href="#skills" class="nav-link hover:text-blue-500 transition-colors">기술</a>
                 <a href="#projects" class="nav-link hover:text-blue-500 transition-colors">프로젝트</a>
+                <a href="#social" class="nav-link hover:text-blue-500 transition-colors">SNS</a>
                 <a href="#contact" class="nav-link hover:text-blue-500 transition-colors">연락처</a>
             </div>
 
             <!-- 모바일 메뉴 토글 -->
-            <button id="menuToggle" class="md:hidden flex flex-col gap-1">
+            <button id="menuToggle" class="md:hidden flex flex-col gap-1" aria-label="메뉴 열기/닫기" aria-expanded="false" aria-controls="mobileMenu">
                 <span class="block w-6 h-0.5 bg-gray-800"></span>
                 <span class="block w-6 h-0.5 bg-gray-800"></span>
                 <span class="block w-6 h-0.5 bg-gray-800"></span>
@@ -38,6 +51,7 @@
             <a href="#experience" class="block px-4 py-2 hover:bg-gray-100">경력</a>
             <a href="#skills" class="block px-4 py-2 hover:bg-gray-100">기술</a>
             <a href="#projects" class="block px-4 py-2 hover:bg-gray-100">프로젝트</a>
+            <a href="#social" class="block px-4 py-2 hover:bg-gray-100">SNS</a>
             <a href="#contact" class="block px-4 py-2 hover:bg-gray-100">연락처</a>
         </div>
     </nav>
@@ -48,16 +62,16 @@
         <section id="profile" class="gradient-bg text-white py-20 md:py-32 text-center">
             <div class="max-w-6xl mx-auto px-4">
                 <h1 class="text-4xl md:text-5xl font-bold mb-4">김개발</h1>
-                <p class="text-xl md:text-2xl mb-2">풀스택 웹 개발자</p>
+                <p id="typing-text" class="text-xl md:text-2xl mb-2">풀스택 웹 개발자</p>
                 <p class="text-lg text-blue-100 mb-8">React, Node.js, 그리고 모던 웹 기술을 활용한 개발</p>
                 <a href="#contact" class="btn-primary inline-block">연락하기</a>
             </div>
         </section>
 
         <!-- About 섹션 -->
-        <section id="about" class="py-16 md:py-24 bg-gray-50">
+        <section id="about" class="py-16 md:py-24 bg-gray-50" aria-labelledby="about-heading">
             <div class="max-w-6xl mx-auto px-4">
-                <h2 class="section-title">소개</h2>
+                <h2 id="about-heading" class="section-title">소개</h2>
                 <div class="grid md:grid-cols-2 gap-8">
                     <div>
                         <p class="text-gray-700 mb-4 leading-relaxed">
@@ -85,9 +99,9 @@
         </section>
 
         <!-- Experience 섹션 -->
-        <section id="experience" class="py-16 md:py-24">
+        <section id="experience" class="py-16 md:py-24" aria-labelledby="experience-heading">
             <div class="max-w-6xl mx-auto px-4">
-                <h2 class="section-title">경력</h2>
+                <h2 id="experience-heading" class="section-title">경력</h2>
                 <div class="space-y-6">
                     <!-- 경력 항목 1 -->
                     <div class="border-l-4 border-blue-500 pl-6 py-4">
@@ -126,9 +140,9 @@
         </section>
 
         <!-- Skills 섹션 -->
-        <section id="skills" class="py-16 md:py-24 bg-gray-50">
+        <section id="skills" class="py-16 md:py-24 bg-gray-50" aria-labelledby="skills-heading">
             <div class="max-w-6xl mx-auto px-4">
-                <h2 class="section-title">기술 스택</h2>
+                <h2 id="skills-heading" class="section-title">기술 스택</h2>
                 <div class="grid md:grid-cols-3 gap-8">
                     <!-- 프론트엔드 -->
                     <div class="bg-white p-6 rounded-lg shadow-md">
@@ -173,9 +187,9 @@
         </section>
 
         <!-- Projects 섹션 -->
-        <section id="projects" class="py-16 md:py-24">
+        <section id="projects" class="py-16 md:py-24" aria-labelledby="projects-heading">
             <div class="max-w-6xl mx-auto px-4">
-                <h2 class="section-title">프로젝트</h2>
+                <h2 id="projects-heading" class="section-title">프로젝트</h2>
                 <div class="grid md:grid-cols-2 gap-8">
                     <!-- 프로젝트 1 -->
                     <div class="bg-white rounded-lg shadow-md overflow-hidden card-hover">
@@ -190,7 +204,7 @@
                                 <span class="skill-badge">Node.js</span>
                                 <span class="skill-badge">MongoDB</span>
                             </div>
-                            <a href="#" class="text-blue-500 font-semibold hover:underline">프로젝트 보기 →</a>
+                            <a href="#" class="text-blue-500 font-semibold hover:underline" aria-label="이커머스 플랫폼 프로젝트 보기 (새 창에서 열림)">프로젝트 보기 →</a>
                         </div>
                     </div>
 
@@ -207,7 +221,7 @@
                                 <span class="skill-badge">WebSocket</span>
                                 <span class="skill-badge">PostgreSQL</span>
                             </div>
-                            <a href="#" class="text-blue-500 font-semibold hover:underline">프로젝트 보기 →</a>
+                            <a href="#" class="text-blue-500 font-semibold hover:underline" aria-label="실시간 협업 도구 프로젝트 보기 (새 창에서 열림)">프로젝트 보기 →</a>
                         </div>
                     </div>
 
@@ -224,7 +238,7 @@
                                 <span class="skill-badge">D3.js</span>
                                 <span class="skill-badge">Python</span>
                             </div>
-                            <a href="#" class="text-blue-500 font-semibold hover:underline">프로젝트 보기 →</a>
+                            <a href="#" class="text-blue-500 font-semibold hover:underline" aria-label="분석 대시보드 프로젝트 보기 (새 창에서 열림)">프로젝트 보기 →</a>
                         </div>
                     </div>
 
@@ -241,17 +255,92 @@
                                 <span class="skill-badge">Express</span>
                                 <span class="skill-badge">JWT</span>
                             </div>
-                            <a href="#" class="text-blue-500 font-semibold hover:underline">프로젝트 보기 →</a>
+                            <a href="#" class="text-blue-500 font-semibold hover:underline" aria-label="모바일 앱 API 프로젝트 보기 (새 창에서 열림)">프로젝트 보기 →</a>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
+        <!-- SNS 링크 섹션 -->
+        <section id="social" class="py-16 md:py-24" aria-labelledby="social-heading">
+            <div class="max-w-6xl mx-auto px-4">
+                <h2 id="social-heading" class="section-title text-center">소셜 미디어</h2>
+                <p class="text-center text-gray-600 text-lg mb-12">
+                    다양한 플랫폼에서 저를 팔로우하고 최신 소식을 받아보세요.
+                </p>
+                <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-6">
+                    <!-- GitHub -->
+                    <a href="https://github.com" target="_blank" rel="noopener noreferrer"
+                       class="bg-gray-800 text-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow text-center card-hover">
+                        <div class="text-5xl mb-4">🐙</div>
+                        <h3 class="text-xl font-bold mb-2">GitHub</h3>
+                        <p class="text-gray-300 text-sm">코드 및 포트폴리오</p>
+                    </a>
+
+                    <!-- YouTube -->
+                    <a href="https://youtube.com" target="_blank" rel="noopener noreferrer"
+                       class="bg-red-600 text-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow text-center card-hover">
+                        <div class="text-5xl mb-4">🎥</div>
+                        <h3 class="text-xl font-bold mb-2">YouTube</h3>
+                        <p class="text-gray-100 text-sm">튜토리얼 및 개발 영상</p>
+                    </a>
+
+                    <!-- Instagram -->
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer"
+                       class="bg-gradient-to-r from-pink-400 to-purple-500 text-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow text-center card-hover">
+                        <div class="text-5xl mb-4">📷</div>
+                        <h3 class="text-xl font-bold mb-2">Instagram</h3>
+                        <p class="text-gray-100 text-sm">일상 및 개발 근황</p>
+                    </a>
+
+                    <!-- LinkedIn -->
+                    <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer"
+                       class="bg-blue-700 text-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow text-center card-hover">
+                        <div class="text-5xl mb-4">💼</div>
+                        <h3 class="text-xl font-bold mb-2">LinkedIn</h3>
+                        <p class="text-gray-100 text-sm">전문가 프로필</p>
+                    </a>
+
+                    <!-- Twitter/X -->
+                    <a href="https://twitter.com" target="_blank" rel="noopener noreferrer"
+                       class="bg-black text-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow text-center card-hover">
+                        <div class="text-5xl mb-4">𝕏</div>
+                        <h3 class="text-xl font-bold mb-2">Twitter/X</h3>
+                        <p class="text-gray-300 text-sm">기술 뉴스 및 의견</p>
+                    </a>
+
+                    <!-- Blog -->
+                    <a href="https://blog.example.com" target="_blank" rel="noopener noreferrer"
+                       class="bg-orange-500 text-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow text-center card-hover">
+                        <div class="text-5xl mb-4">📝</div>
+                        <h3 class="text-xl font-bold mb-2">Blog</h3>
+                        <p class="text-gray-100 text-sm">개발 블로그 및 글</p>
+                    </a>
+
+                    <!-- Tistory -->
+                    <a href="https://tistory.com" target="_blank" rel="noopener noreferrer"
+                       class="bg-indigo-600 text-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow text-center card-hover">
+                        <div class="text-5xl mb-4">📚</div>
+                        <h3 class="text-xl font-bold mb-2">Tistory</h3>
+                        <p class="text-gray-100 text-sm">기술 블로그</p>
+                    </a>
+
+                    <!-- Notion -->
+                    <a href="https://notion.so" target="_blank" rel="noopener noreferrer"
+                       class="bg-slate-700 text-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow text-center card-hover">
+                        <div class="text-5xl mb-4">📄</div>
+                        <h3 class="text-xl font-bold mb-2">Notion</h3>
+                        <p class="text-gray-300 text-sm">포트폴리오 및 문서</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+
         <!-- Contact 섹션 -->
-        <section id="contact" class="py-16 md:py-24 bg-gray-50">
+        <section id="contact" class="py-16 md:py-24 bg-gray-50" aria-labelledby="contact-heading">
             <div class="max-w-6xl mx-auto px-4 text-center">
-                <h2 class="section-title">연락처</h2>
+                <h2 id="contact-heading" class="section-title">연락처</h2>
                 <p class="text-gray-600 text-lg mb-8">
                     새로운 기회나 협업에 대해 이야기하고 싶으신가요? 아래의 정보로 연락주세요.
                 </p>
@@ -287,6 +376,11 @@
             </div>
         </section>
     </main>
+
+    <!-- 맨 위로 버튼 -->
+    <button id="backToTop" class="hidden fixed bottom-8 right-8 w-12 h-12 bg-blue-500 text-white rounded-full shadow-lg flex items-center justify-center hover:bg-blue-600 transition-all duration-300 z-40" aria-label="페이지 맨 위로 이동">
+        ↑
+    </button>
 
     <!-- 푸터 -->
     <footer class="bg-gray-800 text-white py-8">

@@ -42,3 +42,18 @@ html {
 .nav-link.active {
   @apply text-blue-500 border-b-2 border-blue-500;
 }
+
+/* 타이핑 커서 깜빡임 효과 */
+.typing-cursor::after {
+  content: '|';
+  animation: blink 0.7s infinite;
+}
+
+@keyframes blink {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+}
